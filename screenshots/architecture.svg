@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1a1c1c" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#545f73"/>
+    </marker>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#FBF7F2"/>
+    </linearGradient>
+    <linearGradient id="amber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="url(#bg-grad)" rx="16"/>
+  <rect x="1" y="1" width="1118" height="618" fill="none" stroke="#dbc2b0" stroke-width="1.5" rx="16"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#dbc2b0" stroke-opacity="0.2" stroke-width="1">
+    <path d="M0 80H1120M0 160H1120M0 240H1120M0 320H1120M0 400H1120M0 480H1120M0 560H1120"/>
+    <path d="M160 0V620M320 0V620M480 0V620M640 0V620M800 0V620M960 0V620"/>
+  </g>
+
+  <!-- Header -->
+  <g transform="translate(40, 32)">
+    <rect x="0" y="2" width="34" height="34" rx="8" fill="url(#amber-grad)"/>
+    <path d="M11 10h8l4 4v14H11V10zm7 1.5V15h3.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+    <text x="46" y="20" font-size="18" font-weight="800" fill="#1a1c1c" letter-spacing="-0.3">RetrievAI — System &amp; RAG Pipeline Architecture</text>
+    <text x="46" y="36" font-size="11.5" font-weight="500" fill="#6b5d52">Full-stack document intelligence platform using React, Express, MongoDB Atlas, and Google Gemini</text>
+  </g>
+
+  <!-- Legend badge -->
+  <g transform="translate(835, 38)">
+    <rect width="245" height="28" rx="14" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#D97706"/>
+    <text x="26" y="18" font-size="10.5" font-weight="600" fill="#554336">Ingestion / Query Flow</text>
+    <circle cx="160" cy="14" r="4" fill="#545f73"/>
+    <text x="170" y="18" font-size="10.5" font-weight="600" fill="#554336">SSE / Auth</text>
+  </g>
+
+  <!-- Tier 1: Frontend -->
+  <g transform="translate(40, 108)">
+    <rect width="245" height="350" rx="12" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect width="245" height="38" rx="12" fill="#FEF3C7"/>
+    <rect y="22" width="245" height="16" fill="#FEF3C7"/>
+    <line x1="0" y1="38" x2="245" y2="38" stroke="#dbc2b0" stroke-width="1"/>
+    <text x="16" y="24" font-size="12" font-weight="800" fill="#8d4b00" letter-spacing="0.4">FRONTEND (REACT + VITE)</text>
+
+    <!-- Sub-boxes -->
+    <g transform="translate(16, 54)">
+      <rect width="213" height="60" rx="8" fill="#FAFAFA" stroke="#dbc2b0" stroke-width="1"/>
+      <text x="12" y="22" font-size="12" font-weight="700" fill="#1a1c1c">Landing &amp; Auth Modal</text>
+      <text x="12" y="39" font-size="10.5" fill="#545f73">Canvas hero, Beta plan, JWT</text>
+      <text x="12" y="52" font-size="10.5" fill="#545f73">login / register + localStorage</text>
+    </g>
+
+    <g transform="translate(16, 128)">
+      <rect width="213" height="66" rx="8" fill="#FAFAFA" stroke="#dbc2b0" stroke-width="1"/>
+      <text x="12" y="22" font-size="12" font-weight="700" fill="#1a1c1c">Document Workspace</text>
+      <text x="12" y="39" font-size="10.5" fill="#545f73">Drag-and-drop upload (PDF,</text>
+      <text x="12" y="52" font-size="10.5" fill="#545f73">DOCX, TXT, PNG/JPEG/WEBP)</text>
+    </g>
+
+    <g transform="translate(16, 208)">
+      <rect width="213" height="66" rx="8" fill="#FAFAFA" stroke="#dbc2b0" stroke-width="1"/>
+      <text x="12" y="22" font-size="12" font-weight="700" fill="#1a1c1c">Streaming Chat UI</text>
+      <text x="12" y="39" font-size="10.5" fill="#545f73">SSE token reader, inline attach,</text>
+      <text x="12" y="52" font-size="10.5" fill="#545f73">expandable citation excerpts</text>
+    </g>
+
+    <g transform="translate(16, 288)">
+      <rect width="213" height="44" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1"/>
+      <text x="12" y="19" font-size="10.5" font-weight="700" fill="#92400E">Optional BYO API Key</text>
+      <text x="12" y="34" font-size="10" fill="#B45309">Header: x-gemini-api-key</text>
+    </g>
+  </g>
+
+  <!-- Tier 2: Backend Express API -->
+  <g transform="translate(345, 108)">
+    <rect width="420" height="350" rx="12" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect width="420" height="38" rx="12" fill="#F5EFE6"/>
+    <rect y="22" width="420" height="16" fill="#F5EFE6"/>
+    <line x1="0" y1="38" x2="420" y2="38" stroke="#dbc2b0" stroke-width="1"/>
+    <text x="16" y="24" font-size="12" font-weight="800" fill="#8d4b00" letter-spacing="0.4">BACKEND API (NODE.JS + EXPRESS)</text>
+
+    <!-- Auth Middleware -->
+    <g transform="translate(16, 54)">
+      <rect width="388" height="48" rx="8" fill="#F8FAFC" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="14" y="20" font-size="11.5" font-weight="700" fill="#1e293b">JWT Auth Middleware &amp; Routes (/api/auth)</text>
+      <text x="14" y="36" font-size="10.5" fill="#545f73">bcryptjs hashing · 7-day JWT · requireAuth guard on /api/documents</text>
+    </g>
+
+    <!-- Ingestion Pipeline -->
+    <g transform="translate(16, 118)">
+      <rect width="388" height="100" rx="8" fill="#FFFDF9" stroke="#D97706" stroke-width="1.2"/>
+      <text x="14" y="22" font-size="11.5" font-weight="800" fill="#B45309">1. Document Ingestion Pipeline (POST /upload)</text>
+
+      <rect x="14" y="36" width="84" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="56" y="57" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">Multer</text>
+      <text x="56" y="72" font-size="9.5" fill="#6b5d52" text-anchor="middle">10 MB memory</text>
+
+      <path d="M98 61H112" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+      <rect x="114" y="36" width="112" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="170" y="56" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">Parser / OCR</text>
+      <text x="170" y="71" font-size="9.5" fill="#6b5d52" text-anchor="middle">pdf-parse · mammoth</text>
+      <text x="170" y="81" font-size="9" fill="#6b5d52" text-anchor="middle">Gemini Flash OCR</text>
+
+      <path d="M226 61H240" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+      <rect x="242" y="36" width="132" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="308" y="56" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">Word-Aware Chunker</text>
+      <text x="308" y="72" font-size="9.5" fill="#6b5d52" text-anchor="middle">1200 chars · 200 overlap</text>
+    </g>
+
+    <!-- Retrieval & Streaming Pipeline -->
+    <g transform="translate(16, 232)">
+      <rect width="388" height="100" rx="8" fill="#FFFDF9" stroke="#D97706" stroke-width="1.2"/>
+      <text x="14" y="22" font-size="11.5" font-weight="800" fill="#B45309">2. Retrieval &amp; Grounded Streaming (POST /query)</text>
+
+      <rect x="14" y="36" width="106" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="67" y="57" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">Embed Query</text>
+      <text x="67" y="72" font-size="9.5" fill="#6b5d52" text-anchor="middle">Dense vector</text>
+
+      <path d="M120 61H134" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+      <rect x="136" y="36" width="114" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="193" y="56" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">Cosine Similarity</text>
+      <text x="193" y="72" font-size="9.5" fill="#6b5d52" text-anchor="middle">Top 10 chunks</text>
+
+      <path d="M250 61H264" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+      <rect x="266" y="36" width="108" height="50" rx="6" fill="#FFFFFF" stroke="#dbc2b0"/>
+      <text x="320" y="56" font-size="10" font-weight="700" fill="#1a1c1c" text-anchor="middle">SSE Stream</text>
+      <text x="320" y="72" font-size="9.5" fill="#6b5d52" text-anchor="middle">Citations + tokens</text>
+    </g>
+  </g>
+
+  <!-- Tier 3: External Services (Gemini + MongoDB Atlas) -->
+  <g transform="translate(825, 108)">
+    <!-- Gemini Box -->
+    <rect width="255" height="165" rx="12" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect width="255" height="38" rx="12" fill="#EEF2FF"/>
+    <rect y="22" width="255" height="16" fill="#EEF2FF"/>
+    <line x1="0" y1="38" x2="255" y2="38" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="16" y="24" font-size="12" font-weight="800" fill="#3730a3" letter-spacing="0.4">GOOGLE GEMINI API</text>
+
+    <g transform="translate(16, 54)">
+      <rect width="223" height="44" rx="7" fill="#F8FAFC" stroke="#cbd5e1"/>
+      <text x="12" y="19" font-size="11" font-weight="700" fill="#1a1c1c">gemini-embedding-001</text>
+      <text x="12" y="34" font-size="10" fill="#545f73">Document &amp; query embeddings</text>
+    </g>
+    <g transform="translate(16, 108)">
+      <rect width="223" height="44" rx="7" fill="#F8FAFC" stroke="#cbd5e1"/>
+      <text x="12" y="19" font-size="11" font-weight="700" fill="#1a1c1c">gemini-2.5-flash</text>
+      <text x="12" y="34" font-size="10" fill="#545f73">Image OCR &amp; grounded answers</text>
+    </g>
+
+    <!-- MongoDB Atlas Box -->
+    <g transform="translate(0, 185)">
+      <rect width="255" height="165" rx="12" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1.5" filter="url(#shadow)"/>
+      <rect width="255" height="38" rx="12" fill="#ECFDF5"/>
+      <rect y="22" width="255" height="16" fill="#ECFDF5"/>
+      <line x1="0" y1="38" x2="255" y2="38" stroke="#a7f3d0" stroke-width="1"/>
+      <text x="16" y="24" font-size="12" font-weight="800" fill="#065f46" letter-spacing="0.4">MONGODB ATLAS</text>
+
+      <text x="18" y="62" font-size="11" font-weight="700" fill="#1a1c1c">Mongoose Collections</text>
+      <g transform="translate(16, 74)" font-size="10.5" fill="#065f46" font-weight="600">
+        <rect x="0" y="0" width="66" height="24" rx="5" fill="#ECFDF5" stroke="#a7f3d0"/>
+        <text x="33" y="16" text-anchor="middle">Users</text>
+        <rect x="74" y="0" width="72" height="24" rx="5" fill="#ECFDF5" stroke="#a7f3d0"/>
+        <text x="110" y="16" text-anchor="middle">Sessions</text>
+        <rect x="154" y="0" width="69" height="24" rx="5" fill="#ECFDF5" stroke="#a7f3d0"/>
+        <text x="188" y="16" text-anchor="middle">Docs</text>
+
+        <rect x="0" y="34" width="108" height="24" rx="5" fill="#ECFDF5" stroke="#a7f3d0"/>
+        <text x="54" y="50" text-anchor="middle">Chunks + Vectors</text>
+        <rect x="116" y="34" width="107" height="24" rx="5" fill="#ECFDF5" stroke="#a7f3d0"/>
+        <text x="169" y="50" text-anchor="middle">Messages</text>
+      </g>
+      <text x="18" y="150" font-size="9.5" fill="#6b5d52">Cascade delete per session / user isolation</text>
+    </g>
+  </g>
+
+  <!-- Connector Arrows: Frontend <-> Backend -->
+  <path d="M285 200 H343" stroke="#545f73" stroke-width="2" marker-end="url(#arrow-slate)"/>
+  <text x="314" y="193" font-size="9.5" font-weight="700" fill="#545f73" text-anchor="middle">JWT</text>
+
+  <path d="M285 270 H343" stroke="#D97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <text x="314" y="263" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">REST</text>
+
+  <path d="M343 345 H287" stroke="#545f73" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow-slate)"/>
+  <text x="314" y="338" font-size="9.5" font-weight="700" fill="#545f73" text-anchor="middle">SSE</text>
+
+  <!-- Connector Arrows: Backend <-> Gemini & MongoDB -->
+  <path d="M765 190 H823" stroke="#D97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <text x="794" y="182" font-size="9" font-weight="700" fill="#B45309" text-anchor="middle">SDK</text>
+
+  <path d="M765 365 H823" stroke="#065f46" stroke-width="2" marker-end="url(#arrow-slate)"/>
+  <text x="794" y="357" font-size="9" font-weight="700" fill="#065f46" text-anchor="middle">ODM</text>
+
+  <!-- Bottom Deployment Strip -->
+  <g transform="translate(40, 492)">
+    <rect width="1040" height="88" rx="12" fill="#FFFFFF" stroke="#dbc2b0" stroke-width="1.5" filter="url(#shadow)"/>
+    <text x="24" y="28" font-size="11.5" font-weight="800" fill="#8d4b00" letter-spacing="0.4">DEPLOYMENT &amp; SECURITY SUMMARY</text>
+
+    <g transform="translate(24, 42)" font-size="11" fill="#1a1c1c">
+      <rect width="232" height="32" rx="7" fill="#FAFAFA" stroke="#dbc2b0"/>
+      <text x="12" y="20"><tspan font-weight="700">Frontend:</tspan> Vercel (VITE_API_URL)</text>
+
+      <rect x="248" width="238" height="32" rx="7" fill="#FAFAFA" stroke="#dbc2b0"/>
+      <text x="260" y="20"><tspan font-weight="700">Backend:</tspan> Render (Node / Express)</text>
+
+      <rect x="502" width="248" height="32" rx="7" fill="#FAFAFA" stroke="#dbc2b0"/>
+      <text x="514" y="20"><tspan font-weight="700">Grounding:</tspan> Inline [Source X] citations</text>
+
+      <rect x="766" width="226" height="32" rx="7" fill="#FAFAFA" stroke="#dbc2b0"/>
+      <text x="778" y="20"><tspan font-weight="700">Auth:</tspan> Bcrypt + JWT (7d expiry)</text>
+    </g>
+  </g>
+</svg>
